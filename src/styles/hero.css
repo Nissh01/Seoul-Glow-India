@@ -1,0 +1,114 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: rgba(245, 230, 232, 0.4);
+  padding: 5rem 1.25rem;
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 48rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero__eyebrow {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hero__title {
+  margin: 1rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 6vw, 3.75rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+}
+
+.hero__subtitle {
+  margin: 1.5rem auto 0;
+  max-width: 32rem;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+}
+
+.hero__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.75rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.hero__btn--primary {
+  border: 1px solid var(--rose);
+  background: var(--rose);
+  color: #fff;
+}
+
+.hero__btn--primary:hover {
+  background: var(--rose-hover);
+  border-color: var(--rose-hover);
+}
+
+.hero__btn--secondary {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+}
+
+.hero__btn--secondary:hover {
+  background: rgba(245, 230, 232, 0.5);
+  border-color: var(--blush-deep);
+}
+
+.hero__glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.hero__glow--left {
+  top: -4rem;
+  left: -6rem;
+  width: 16rem;
+  height: 16rem;
+  background: rgba(245, 230, 232, 0.8);
+}
+
+.hero__glow--right {
+  right: -4rem;
+  bottom: -4rem;
+  width: 14rem;
+  height: 14rem;
+  background: rgba(232, 196, 202, 0.55);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: 7rem 1.5rem;
+  }
+
+  .hero__subtitle {
+    font-size: 1.05rem;
+  }
+}
